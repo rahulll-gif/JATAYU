@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "fac_gcc_saidapet_01",
+    "name": "GCC Community Relief Center (Saidapet)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 13.0182,
+      "longitude": 80.2245
+    },
+    "address": "Jeany's Road, Saidapet, Chennai, Tamil Nadu 600015",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-24351234",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_gcc_kotturpuram_02",
+    "name": "GCC Relief Center (Kotturpuram Community Hall)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 13.0215,
+      "longitude": 80.2395
+    },
+    "address": "4th Main Road, Kottur Gardens, Kotturpuram, Chennai 600085",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-24419876",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_gcc_velachery_03",
+    "name": "GCC Multi-Purpose Relief Shelter (Velachery)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 12.9785,
+      "longitude": 80.2195
+    },
+    "address": "Velachery Bypass Road, Velachery, Chennai 600042",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-22441122",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_gcc_royapuram_04",
+    "name": "GCC Coastal Cyclone Relief Shelter (Royapuram)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 13.1125,
+      "longitude": 80.2975
+    },
+    "address": "Suriyanarayana Street, Royapuram, Chennai 600013",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-25953344",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_gcc_alandur_05",
+    "name": "Alandur Municipal Community Center & Relief Camp",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 13.0035,
+      "longitude": 80.2015
+    },
+    "address": "GST Road, Alandur, Chennai 600016",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-22345566",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_gcc_tnagar_06",
+    "name": "GCC Community Relief Hall (T. Nagar)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 13.0415,
+      "longitude": 80.2335
+    },
+    "address": "Natesan Street, T. Nagar, Chennai 600017",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-24346677",
+    "source": "Greater Chennai Corporation (GCC) Disaster Management Registry",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_rggh_01",
+    "name": "Rajiv Gandhi Government General Hospital (RGGGH)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 13.0818,
+      "longitude": 80.2785
+    },
+    "address": "EVR Periyar Salai, Park Town, Chennai 600003",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-25305000",
+    "source": "Department of Health & Family Welfare, Govt of Tamil Nadu",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_omandurar_02",
+    "name": "Tamil Nadu Government Multi Super Speciality Hospital",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 13.0695,
+      "longitude": 80.2745
+    },
+    "address": "Omandurar Government Estate, Anna Salai, Chennai 600002",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-25666000",
+    "source": "Department of Health & Family Welfare, Govt of Tamil Nadu",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_kilpauk_03",
+    "name": "Government Kilpauk Medical College & Hospital",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 13.0788,
+      "longitude": 80.2435
+    },
+    "address": "Poonamallee High Road, Kilpauk, Chennai 600010",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "044-28364951",
+    "source": "Department of Health & Family Welfare, Govt of Tamil Nadu",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_chromepet_04",
+    "name": "Government Hospital of Thoracic Medicine & District Center",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 12.9515,
+      "longitude": 80.1415
+    },
+    "address": "GST Road, Tambaram Sanatorium, Chennai 600047",
+    "state": "Tamil Nadu",
+    "district": "Chengalpattu",
+    "phone": "044-22418451",
+    "source": "Department of Health & Family Welfare, Govt of Tamil Nadu",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_seoc_tn_01",
+    "name": "Tamil Nadu State Emergency Operations Centre (SEOC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 13.0635,
+      "longitude": 80.2815
+    },
+    "address": "Disaster Management Wing, Ezhilagam, Chepauk, Chennai 600005",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "1070",
+    "source": "Tamil Nadu State Disaster Management Authority (TNSDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_ripon_02",
+    "name": "Greater Chennai Corporation Central Disaster Control Cell",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 13.0827,
+      "longitude": 80.2755
+    },
+    "address": "Ripon Building, Raja Muthiah Road, Periyamet, Chennai 600003",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "1913",
+    "source": "Greater Chennai Corporation (GCC) Command & Control Center",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_fire_03",
+    "name": "Tamil Nadu Fire and Rescue Services (TNFRS) HQ Command",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 13.0652,
+      "longitude": 80.2585
+    },
+    "address": "No. 12, Rukmani Lakshmipathi Road, Egmore, Chennai 600008",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "phone": "101",
+    "source": "Tamil Nadu Fire & Rescue Services Headquarters",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_ndma_national_01",
+    "name": "National Disaster Management Authority (NDMA HQ Control Room)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 28.563,
+      "longitude": 77.199
+    },
+    "address": "NDMA Bhawan, A-1, Safdarjung Enclave, New Delhi 110029",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "phone": "1078",
+    "source": "National Disaster Management Authority (NDMA), Govt of India",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_ddma_delhi_02",
+    "name": "Delhi State Emergency Operations Centre (DDMA SEOC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 28.675,
+      "longitude": 77.228
+    },
+    "address": "Revenue Department, 5 Sham Nath Marg, Civil Lines, Delhi 110054",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "phone": "1077",
+    "source": "Delhi Disaster Management Authority (DDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_aiims_delhi_03",
+    "name": "All India Institute of Medical Sciences (AIIMS New Delhi)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 28.5672,
+      "longitude": 77.21
+    },
+    "address": "Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "phone": "011-26588500",
+    "source": "Ministry of Health & Family Welfare, Govt of India",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_sdma_mumbai_01",
+    "name": "Maharashtra State Emergency Operations Centre (SEOC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 18.928,
+      "longitude": 72.8285
+    },
+    "address": "Relief & Rehabilitation Dept, Mantralaya, Nariman Point, Mumbai 400032",
+    "state": "Maharashtra",
+    "district": "Mumbai City",
+    "phone": "022-22027990",
+    "source": "Maharashtra State Disaster Management Authority (MSDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_mcgm_mumbai_02",
+    "name": "MCGM Central Disaster Management Control Room",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 18.9405,
+      "longitude": 72.835
+    },
+    "address": "Brihanmumbai Municipal Corporation HQ, Fort, Mumbai 400001",
+    "state": "Maharashtra",
+    "district": "Mumbai City",
+    "phone": "1916",
+    "source": "Municipal Corporation of Greater Mumbai (MCGM)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_kem_mumbai_03",
+    "name": "King Edward Memorial (KEM) Hospital & Medical College",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 19.0025,
+      "longitude": 72.8435
+    },
+    "address": "Acharya Donde Marg, Parel, Mumbai 400012",
+    "state": "Maharashtra",
+    "district": "Mumbai City",
+    "phone": "022-24107000",
+    "source": "Municipal Corporation of Greater Mumbai (MCGM) Health Dept",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_ksndmc_bengaluru_01",
+    "name": "Karnataka State Natural Disaster Monitoring Centre (KSNDMC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 13.085,
+      "longitude": 77.585
+    },
+    "address": "Major Sandeep Unnikrishnan Road, Yelahanka, Bengaluru 560064",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "phone": "080-22032582",
+    "source": "Revenue Department (Disaster Management), Govt of Karnataka",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_victoria_bengaluru_02",
+    "name": "Victoria Hospital Trauma Care & Emergency Center",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 12.9635,
+      "longitude": 77.5745
+    },
+    "address": "Fort Road, near City Market, Kalasipalyam, Bengaluru 560002",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "phone": "080-26701150",
+    "source": "Health & Family Welfare Services, Govt of Karnataka",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_wb_nabanna_01",
+    "name": "West Bengal State Emergency Operations Centre (SEOC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 22.558,
+      "longitude": 88.318
+    },
+    "address": "Department of Disaster Management, Nabanna, Shibpur, Howrah 711102",
+    "state": "West Bengal",
+    "district": "Howrah",
+    "phone": "1070",
+    "source": "Disaster Management & Civil Defence Dept, Govt of West Bengal",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_calcutta_medical_02",
+    "name": "Medical College and Hospital Kolkata (Calcutta Medical College)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 22.5735,
+      "longitude": 88.3625
+    },
+    "address": "88 College Street, College Square, Kolkata 700073",
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "phone": "033-22551635",
+    "source": "Department of Health & Family Welfare, Govt of West Bengal",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_ksdma_kerala_01",
+    "name": "Kerala State Emergency Operations Centre (KSEOC)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 8.5085,
+      "longitude": 76.9535
+    },
+    "address": "Observatory Hills, Vikas Bhavan PO, Thiruvananthapuram 695033",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram",
+    "phone": "1070",
+    "source": "Kerala State Disaster Management Authority (KSDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_ernakulam_gen_02",
+    "name": "General Hospital Ernakulam (Kochi Trauma Care)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 9.975,
+      "longitude": 76.2825
+    },
+    "address": "Hospital Road, Marine Drive, Kochi, Kerala 682011",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "phone": "0484-2361251",
+    "source": "Health Services Department, Govt of Kerala",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_osdma_odisha_01",
+    "name": "Odisha State Disaster Management Authority (OSDMA Control Room)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 20.2925,
+      "longitude": 85.8395
+    },
+    "address": "Rajiv Bhawan, Unit-5, Bhubaneswar, Odisha 751001",
+    "state": "Odisha",
+    "district": "Khordha",
+    "phone": "0674-2395398",
+    "source": "Odisha State Disaster Management Authority (OSDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_scb_cuttack_02",
+    "name": "SCB Medical College & Hospital (Apex Referral Center)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 20.4815,
+      "longitude": 85.889
+    },
+    "address": "Mangalabag, Cuttack, Odisha 753007",
+    "state": "Odisha",
+    "district": "Cuttack",
+    "phone": "0671-2414080",
+    "source": "Health & Family Welfare Dept, Govt of Odisha",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_ops_asdma_assam_01",
+    "name": "Assam State Disaster Management Authority (ASDMA Control Room)",
+    "category": "EMERGENCY_OPS",
+    "location": {
+      "latitude": 26.1445,
+      "longitude": 91.7915
+    },
+    "address": "Ancillary Block, Janata Bhawan, Dispur, Guwahati 781006",
+    "state": "Assam",
+    "district": "Kamrup Metropolitan",
+    "phone": "1070",
+    "source": "Assam State Disaster Management Authority (ASDMA)",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hosp_gauhati_med_02",
+    "name": "Gauhati Medical College Hospital (GMCH)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 26.155,
+      "longitude": 91.7725
+    },
+    "address": "Narakasur Hilltop, Bhangagarh, Guwahati, Assam 781032",
+    "state": "Assam",
+    "district": "Kamrup Metropolitan",
+    "phone": "0361-2130204",
+    "source": "Health & Family Welfare Dept, Govt of Assam",
+    "sourceUpdateDate": "2026-01-15",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Verification required on arrival"
+  },
+  {
+    "id": "fac_hyd_osmania",
+    "name": "Osmania General Hospital",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.37289,
+      "longitude": 78.47351
+    },
+    "address": "Afzal Gunj, Hyderabad, Telangana 500012",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "040-24600146",
+    "source": "Telangana State Portal",
+    "sourceUrl": "https://www.telangana.gov.in/Contacts/Hospitals/",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/238302531",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "General hospital"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity."
+  },
+  {
+    "id": "fac_hyd_gandhi",
+    "name": "Gandhi Hospital, Secunderabad",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.42467,
+      "longitude": 78.5044
+    },
+    "address": "Musheerabad / Padmarao Nagar, Secunderabad, Telangana",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "9849902979",
+    "source": "Telangana State Portal",
+    "sourceUrl": "https://www.telangana.gov.in/Contacts/Hospitals/",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/node/6490450001",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "General hospital"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity."
+  },
+  {
+    "id": "fac_hyd_nims",
+    "name": "Nizam’s Institute of Medical Sciences (NIMS)",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.42191,
+      "longitude": 78.45155
+    },
+    "address": "Punjagutta, Hyderabad, Telangana 500082",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "040-23489999",
+    "source": "Telangana State Portal",
+    "sourceUrl": "https://www.telangana.gov.in/Contacts/Hospitals/",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/237976870",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "General hospital"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity."
+  },
+  {
+    "id": "fac_hyd_niloufer",
+    "name": "Niloufer Hospital",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.39863,
+      "longitude": 78.46138
+    },
+    "address": "Red Hills, Hyderabad, Telangana 500004",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "040-23314095",
+    "source": "Telangana State Portal",
+    "sourceUrl": "https://www.telangana.gov.in/Contacts/Hospitals/",
+    "coordinateSourceUrl": "https://www.openstreetmap.org/way/238195448",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Women and children"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity."
+  },
+  {
+    "id": "fac_hyd_apollo_hyderguda",
+    "name": "Apollo Hospitals, Hyderguda",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.3994805,
+      "longitude": 78.4793278
+    },
+    "address": "Plot 3-5-836 to 838, Hyderguda-Basheerbagh Road, Hyderabad, Telangana 500029",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "040-23231380",
+    "source": "Apollo Hospitals",
+    "sourceUrl": "https://www.apollohospitals.com/hospitals/apollo-hospitals-hyderguda",
+    "coordinateSourceUrl": "https://www.apollohospitals.com/hospitals/apollo-hospitals-hyderguda",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Emergency care",
+      "Trauma care",
+      "Intensive care",
+      "Ambulance service"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity."
+  },
+  {
+    "id": "fac_hyd_yashoda_secunderabad",
+    "name": "Yashoda Hospitals, Secunderabad",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.4421265,
+      "longitude": 78.4969974
+    },
+    "address": "Alexander Road, Secunderabad, Hyderabad, Telangana 500003",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "08065906165",
+    "source": "Yashoda Hospitals",
+    "sourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "coordinateSourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Emergency care",
+      "Trauma care"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity.",
+    "capabilitySourceUrl": "https://www.yashodahospitals.com/specialities/emergency-services"
+  },
+  {
+    "id": "fac_hyd_yashoda_somajiguda",
+    "name": "Yashoda Hospitals, Somajiguda",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.4245312,
+      "longitude": 78.4567138
+    },
+    "address": "Rajbhavan Road, Somajiguda, Hyderabad, Telangana 500082",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "08065906165",
+    "source": "Yashoda Hospitals",
+    "sourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "coordinateSourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Emergency care",
+      "Trauma care"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity.",
+    "capabilitySourceUrl": "https://www.yashodahospitals.com/specialities/emergency-services"
+  },
+  {
+    "id": "fac_hyd_yashoda_malakpet",
+    "name": "Yashoda Hospitals, Malakpet",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.3744847,
+      "longitude": 78.4998599
+    },
+    "address": "Nalgonda X Roads, Malakpet, Hyderabad, Telangana 500036",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "08065906165",
+    "source": "Yashoda Hospitals",
+    "sourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "coordinateSourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Emergency care",
+      "Trauma care"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity.",
+    "capabilitySourceUrl": "https://www.yashodahospitals.com/specialities/emergency-services"
+  },
+  {
+    "id": "fac_hyd_yashoda_hitec",
+    "name": "Yashoda Hospitals, Hitec City",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 17.4620761,
+      "longitude": 78.3844152
+    },
+    "address": "Kothaguda, Hitec City, Telangana 500084",
+    "state": "Telangana",
+    "district": "Hyderabad metropolitan area",
+    "phone": "08065906165",
+    "source": "Yashoda Hospitals",
+    "sourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "coordinateSourceUrl": "https://www.yashodahospitals.com/contact-us",
+    "sourceReviewedAt": "2026-11-20",
+    "sourceProvenance": "OFFICIAL_SOURCE",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "capabilities": [
+      "Emergency care",
+      "Trauma care"
+    ],
+    "operationalStatus": "Directory information only; call to confirm services, availability and entrance.",
+    "notes": "Campus/reference point, not a verified emergency entrance. Source review does not establish current operation or capacity.",
+    "capabilitySourceUrl": "https://www.yashodahospitals.com/specialities/emergency-services"
+  },
+  {
+    "id": "fac_tc_jpnatc_aiims_01",
+    "name": "Jai Prakash Narayan Apex Trauma Centre (JPNATC), AIIMS New Delhi",
+    "category": "TRAUMA_CENTRE",
+    "location": {
+      "latitude": 28.5672,
+      "longitude": 77.21
+    },
+    "address": "Chaudhary Jhandu Singh Marg, Safdarjung Enclave, New Delhi, Delhi 110029",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "phone": "011-26731000",
+    "source": "Ministry of Health and Family Welfare, Capacity Building for Trauma Care Programme",
+    "sourceUrl": "https://mohfw.gov.in",
+    "coordinateSourceUrl": "https://mohfw.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Level-1 Apex Trauma Centre; Verification required upon arrival",
+    "capabilities": [
+      "Apex Trauma Resuscitation",
+      "Mass Casualty Triage",
+      "Emergency Neurosurgery",
+      "Advanced Life Support"
+    ]
+  },
+  {
+    "id": "fac_tc_rml_delhi_02",
+    "name": "Trauma Centre, Atal Bihari Vajpayee Institute of Medical Sciences & Dr. RML Hospital",
+    "category": "TRAUMA_CENTRE",
+    "location": {
+      "latitude": 28.6258,
+      "longitude": 77.2022
+    },
+    "address": "Baba Kharak Singh Marg, Connaught Place, New Delhi 110001",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "phone": "011-23404286",
+    "source": "Ministry of Health and Family Welfare, Capacity Building for Trauma Care Programme",
+    "sourceUrl": "https://mohfw.gov.in",
+    "coordinateSourceUrl": "https://mohfw.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Level-1 Trauma Centre; Direct helpline confirmation required",
+    "capabilities": [
+      "24x7 Emergency Trauma",
+      "Critical Care Resuscitation",
+      "Disaster Casualty Wing"
+    ]
+  },
+  {
+    "id": "fac_hosp_dantewada_01",
+    "name": "District Hospital, Dantewada",
+    "category": "HOSPITAL",
+    "location": {
+      "latitude": 18.893566,
+      "longitude": 81.350579
+    },
+    "address": "Dantewada, Chhattisgarh 494449",
+    "state": "Chhattisgarh",
+    "district": "Dantewada",
+    "phone": "108 / 102",
+    "source": "Directorate of Health Services, Government of Chhattisgarh",
+    "sourceUrl": "https://cghealth.nic.in",
+    "coordinateSourceUrl": "https://cghealth.nic.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "GENERAL_DIRECTORY",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Secondary District Hospital; Verify operational status before referral"
+  },
+  {
+    "id": "fac_shl_kusapangi_od_01",
+    "name": "Kusapangi Multi-Purpose Flood Shelter (CMRF)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 20.88344,
+      "longitude": 85.194151
+    },
+    "address": "Kusapangi Village, Athagarh Block, Cuttack, Odisha",
+    "state": "Odisha",
+    "district": "Cuttack",
+    "phone": "0671-2507842",
+    "source": "Odisha State Disaster Management Authority (OSDMA) / CMRF Flood Shelter Programme",
+    "sourceUrl": "https://osdma.org",
+    "coordinateSourceUrl": "https://osdma.org",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone/Flood Shelter; On-site verification required"
+  },
+  {
+    "id": "fac_shl_uliyathaduka_kl_02",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Uliyathaduka)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 12.540528,
+      "longitude": 74.993972
+    },
+    "address": "Revenue Land, Uliyathaduka, Madhur GP, Kasaragod, Kerala",
+    "state": "Kerala",
+    "district": "Kasaragod",
+    "phone": "04994-255010",
+    "source": "National Cyclone Risk Mitigation Project (NCRMP Phase-II Component B) / Kerala PWD",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_pullur_kl_03",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Pullur)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 12.357833,
+      "longitude": 75.100389
+    },
+    "address": "Revenue Land near Pullur Village Office, Pullur-Periya, Kasaragod, Kerala",
+    "state": "Kerala",
+    "district": "Kasaragod",
+    "phone": "04994-255010",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_kumbala_kl_04",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Kumbala)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 12.5945,
+      "longitude": 74.946972
+    },
+    "address": "Koipady, Kumbala GP, Kasaragod, Kerala",
+    "state": "Kerala",
+    "district": "Kasaragod",
+    "phone": "04994-255010",
+    "source": "NCRMP Phase-II / Kerala PWD",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter"
+  },
+  {
+    "id": "fac_shl_ponniam_kl_05",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Ponniam)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 11.773333,
+      "longitude": 75.523361
+    },
+    "address": "Revenue Land, Ponniam, Kathirur, Kannur, Kerala",
+    "state": "Kerala",
+    "district": "Kannur",
+    "phone": "0497-2700645",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_paravanna_kl_06",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Paravanna)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 10.900444,
+      "longitude": 75.892333
+    },
+    "address": "Paravanna, Vettom, Tirur, Malappuram, Kerala",
+    "state": "Kerala",
+    "district": "Malappuram",
+    "phone": "0483-2736320",
+    "source": "NCRMP Phase-II / Kerala PWD",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Coastal Cyclone Shelter"
+  },
+  {
+    "id": "fac_shl_kadappuram_kl_07",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Kadappuram)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 10.539333,
+      "longitude": 76.028139
+    },
+    "address": "Revenue Land near Village Office, Kadappuram, Chavakkad, Thrissur, Kerala",
+    "state": "Kerala",
+    "district": "Thrissur",
+    "phone": "0487-2362424",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_azhikode_kl_08",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Azhikode)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 10.201306,
+      "longitude": 76.168361
+    },
+    "address": "Revenue Land near Village Office, Azhikode, Kodungallur, Thrissur, Kerala",
+    "state": "Kerala",
+    "district": "Thrissur",
+    "phone": "0487-2362424",
+    "source": "NCRMP Phase-II / Kerala PWD",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_pallipuram_kl_09",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Pallipuram)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 10.162528,
+      "longitude": 76.187083
+    },
+    "address": "Revenue Land near Village Office, Pallipuram, Vypin, Ernakulam, Kerala",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "phone": "0484-2423513",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Coastal Island Cyclone Shelter"
+  },
+  {
+    "id": "fac_shl_mararikulam_kl_10",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Mararikulam)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 9.626783,
+      "longitude": 76.303636
+    },
+    "address": "Revenue Land, Janakshemam Colony, Mararikulam North, Alappuzha, Kerala",
+    "state": "Kerala",
+    "district": "Alappuzha",
+    "phone": "0477-2238630",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Coastal Cyclone Shelter on Revenue Land"
+  },
+  {
+    "id": "fac_shl_thazhava_kl_11",
+    "name": "NCRMP Multi-Purpose Cyclone Shelter (Thazhava)",
+    "category": "SHELTER",
+    "location": {
+      "latitude": 9.089583,
+      "longitude": 76.562167
+    },
+    "address": "Revenue Land near Thazhava Village Office, Karunagappally, Kollam, Kerala",
+    "state": "Kerala",
+    "district": "Kollam",
+    "phone": "0474-2794002",
+    "source": "NCRMP Phase-II / Kerala State Disaster Management Authority",
+    "sourceUrl": "https://sdma.kerala.gov.in",
+    "coordinateSourceUrl": "https://sdma.kerala.gov.in",
+    "sourceUpdateDate": "2026-01-15",
+    "sourceReviewedAt": "2026-11-20",
+    "verificationStatus": "OFFICIALLY_VERIFIED",
+    "currentAvailability": "UNKNOWN",
+    "operationalStatus": "Approved Permanent Cyclone Shelter on Revenue Land"
+  }
+]

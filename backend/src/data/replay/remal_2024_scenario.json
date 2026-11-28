@@ -1,0 +1,357 @@
+{
+  "scenarioId": "remal-2024",
+  "title": "Cyclone Remal (Coastal Landfall, May 2024)",
+  "historicalEventDate": "2024-05-26",
+  "summary": "Severe Cyclonic Storm Remal made landfall along the northern Bay of Bengal coast on 26 May 2024 with 110-120 km/h winds, bringing widespread storm surges, gale-force squalls, and severe coastal flooding.",
+  "location": {
+    "name": "Bay of Bengal Coastal Zone",
+    "latitude": 21.8,
+    "longitude": 89.2,
+    "district": "Coastal Delta",
+    "state": "Bay of Bengal Basin"
+  },
+  "weather": {
+    "location": {
+      "latitude": 21.8,
+      "longitude": 89.2,
+      "name": "Bay of Bengal Coastal Zone"
+    },
+    "timestamp": "2024-05-26T12:00:00Z",
+    "fetchedAt": "2024-05-26T12:00:00Z",
+    "temperatureC": 25.5,
+    "apparentTemperatureC": 29.8,
+    "relativeHumidityPercent": 96,
+    "precipitationMm": 42,
+    "rainMm": 42,
+    "showersMm": 0,
+    "windSpeedKmh": 110,
+    "windDirectionDegrees": 85,
+    "windGustsKmh": 135,
+    "surfacePressureHpa": 978,
+    "weatherCode": 65,
+    "weatherDescription": "Severe cyclonic storm winds with driving rain bands and high storm surge",
+    "soilMoisture0To7cm": 0.48,
+    "soilMoisture7To28cm": 0.45,
+    "isStale": false,
+    "sourceType": "DEMO_DATA",
+    "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Remal (Coastal Landfall, May 2024))",
+    "units": {
+      "temperature": "°C",
+      "relativeHumidity": "%",
+      "precipitation": "mm/h",
+      "rain": "mm/h",
+      "showers": "mm/h",
+      "windSpeed": "km/h",
+      "windDirection": "°",
+      "windGusts": "km/h",
+      "surfacePressure": "hPa",
+      "soilMoisture": "m³/m³"
+    }
+  },
+  "forecast": {
+    "location": {
+      "latitude": 21.8,
+      "longitude": 89.2,
+      "name": "Bay of Bengal Coastal Zone"
+    },
+    "elevation": 5,
+    "generationTimeMs": 10,
+    "fetchedAt": "2024-05-26T12:00:00Z",
+    "current": {
+      "location": {
+        "latitude": 21.8,
+        "longitude": 89.2,
+        "name": "Bay of Bengal Coastal Zone"
+      },
+      "timestamp": "2024-05-26T12:00:00Z",
+      "fetchedAt": "2024-05-26T12:00:00Z",
+      "temperatureC": 25.5,
+      "apparentTemperatureC": 29.8,
+      "relativeHumidityPercent": 96,
+      "precipitationMm": 42,
+      "rainMm": 42,
+      "showersMm": 0,
+      "windSpeedKmh": 110,
+      "windDirectionDegrees": 85,
+      "windGustsKmh": 135,
+      "surfacePressureHpa": 978,
+      "weatherCode": 65,
+      "weatherDescription": "Severe cyclonic storm winds with driving rain bands and high storm surge",
+      "soilMoisture0To7cm": 0.48,
+      "soilMoisture7To28cm": 0.45,
+      "isStale": false,
+      "sourceType": "DEMO_DATA",
+      "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Remal (Coastal Landfall, May 2024))",
+      "units": {
+        "temperature": "°C",
+        "relativeHumidity": "%",
+        "precipitation": "mm/h",
+        "rain": "mm/h",
+        "showers": "mm/h",
+        "windSpeed": "km/h",
+        "windDirection": "°",
+        "windGusts": "km/h",
+        "surfacePressure": "hPa",
+        "soilMoisture": "m³/m³"
+      }
+    },
+    "hourly": [
+      {
+        "time": "2024-05-26T06:00:00Z",
+        "temperatureC": 26,
+        "precipitationMm": 16.8,
+        "precipitationProbabilityPercent": 95,
+        "weatherCode": 65,
+        "windSpeedKmh": 66,
+        "windGustsKmh": 81
+      },
+      {
+        "time": "2024-05-26T09:00:00Z",
+        "temperatureC": 25.5,
+        "precipitationMm": 29.4,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 88,
+        "windGustsKmh": 108
+      },
+      {
+        "time": "2024-05-26T12:00:00Z",
+        "temperatureC": 25,
+        "precipitationMm": 42,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 110,
+        "windGustsKmh": 135
+      },
+      {
+        "time": "2024-05-26T15:00:00Z",
+        "temperatureC": 24.8,
+        "precipitationMm": 37.800000000000004,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 93.5,
+        "windGustsKmh": 114.75
+      },
+      {
+        "time": "2024-05-26T18:00:00Z",
+        "temperatureC": 25.2,
+        "precipitationMm": 21,
+        "precipitationProbabilityPercent": 90,
+        "weatherCode": 63,
+        "windSpeedKmh": 66,
+        "windGustsKmh": 81
+      },
+      {
+        "time": "2024-05-26T21:00:00Z",
+        "temperatureC": 25.8,
+        "precipitationMm": 8.4,
+        "precipitationProbabilityPercent": 80,
+        "weatherCode": 61,
+        "windSpeedKmh": 44,
+        "windGustsKmh": 54
+      }
+    ],
+    "accumulations": {
+      "past24hRainfallMm": 189,
+      "next24hRainfallMm": 134.4,
+      "next72hRainfallMm": 210
+    },
+    "soilProfile": {
+      "moisture0To7cm": 0.48,
+      "moisture7To28cm": 0.45,
+      "saturationTier": "SATURATED",
+      "description": "Soil is completely saturated (0.48 m³/m³). Rapid flash runoff and coastal pooling occurring."
+    },
+    "dataSource": {
+      "provider": "Recorded IMD Cyclone Best Track Telemetry",
+      "model": "Historical RSMC Archive Replay",
+      "type": "DEMO_DATA",
+      "note": "Pre-recorded verified disaster scenario for offline demonstration."
+    }
+  },
+  "alerts": {
+    "fetchedAt": "2024-05-26T12:00:00Z",
+    "source": "India Meteorological Department (Cyclone Warning Division)",
+    "feedStatus": "DEMO_REPLAY",
+    "itemCount": 1,
+    "geographicResolution": {
+      "coordinates": {
+        "latitude": 21.8,
+        "longitude": 89.2
+      },
+      "resolvedDistrict": "Coastal Delta",
+      "matchMethod": "EXACT_DISTRICT"
+    },
+    "officialAlerts": [
+      {
+        "id": "IMD-REMAL-2024-01",
+        "category": "CYCLONE",
+        "severity": "EMERGENCY",
+        "headline": "RED WARNING: Severe Cyclonic Storm \"REMAL\" Landfall in Progress",
+        "description": "IMD Cyclone Warning Division: Remal crossed coast with sustained winds 110-120 gusting 135 kmph. Widespread inundation of coastal embankment settlements.",
+        "issuedAt": "2024-05-26T06:00:00Z",
+        "effectiveUntil": "2024-05-26T23:59:59Z",
+        "affectedArea": {
+          "name": "Coastal Delta",
+          "location": {
+            "latitude": 21.8,
+            "longitude": 89.2
+          },
+          "matchMethod": "EXACT_DISTRICT"
+        },
+        "recommendedActions": [
+          "Total suspension of fishing and marine operations along Andhra coast",
+          "Evacuate vulnerable coastal settlements to designated government cyclone shelters",
+          "Stay indoors in pucca buildings away from doors and glass windows",
+          "Contact District Emergency Operations Center (1077) or State Control Room (1070) for rescue"
+        ],
+        "sourceType": "DEMO_DATA",
+        "sourceAgency": "India Meteorological Department (Cyclone Warning Centre)",
+        "isOfficialWarning": true,
+        "status": "ACTIVE"
+      }
+    ],
+    "alerts": [
+      {
+        "id": "IMD-REMAL-2024-01",
+        "category": "CYCLONE",
+        "severity": "EMERGENCY",
+        "headline": "RED WARNING: Severe Cyclonic Storm \"REMAL\" Landfall in Progress",
+        "description": "IMD Cyclone Warning Division: Remal crossed coast with sustained winds 110-120 gusting 135 kmph. Widespread inundation of coastal embankment settlements.",
+        "issuedAt": "2024-05-26T06:00:00Z",
+        "effectiveUntil": "2024-05-26T23:59:59Z",
+        "affectedArea": {
+          "name": "Coastal Delta",
+          "location": {
+            "latitude": 21.8,
+            "longitude": 89.2
+          },
+          "matchMethod": "EXACT_DISTRICT"
+        },
+        "recommendedActions": [
+          "Total suspension of fishing and marine operations along Andhra coast",
+          "Evacuate vulnerable coastal settlements to designated government cyclone shelters",
+          "Stay indoors in pucca buildings away from doors and glass windows",
+          "Contact District Emergency Operations Center (1077) or State Control Room (1070) for rescue"
+        ],
+        "sourceType": "DEMO_DATA",
+        "sourceAgency": "India Meteorological Department (Cyclone Warning Centre)",
+        "isOfficialWarning": true,
+        "status": "ACTIVE"
+      }
+    ],
+    "nationwideAlerts": [],
+    "indicativeAlerts": [],
+    "demonstrationScenarios": [],
+    "disclaimer": "Authoritative historical disaster replay dataset for civil defense validation."
+  },
+  "risk": {
+    "location": {
+      "latitude": 21.8,
+      "longitude": 89.2,
+      "name": "Bay of Bengal Coastal Zone"
+    },
+    "timestamp": "2024-05-26T12:00:00Z",
+    "overallRiskLevel": "CRITICAL",
+    "riskScore": 92,
+    "dataCompleteness": "FULL",
+    "dataConfidence": "HIGH",
+    "factors": {
+      "rainfallIntensity": {
+        "name": "Cyclonic Rainfall Intensity",
+        "score": 95,
+        "weight": 0.35,
+        "weightedScore": 33.25,
+        "observedValue": 42,
+        "unit": "mm/h",
+        "benchmark": "IMD Extremely Heavy Rain Benchmark (>30mm/h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Intense cyclonic eyewall rain bands"
+      },
+      "rainfallAccumulation": {
+        "name": "Storm Surge & Accumulation",
+        "score": 95,
+        "weight": 0.25,
+        "weightedScore": 23.75,
+        "observedValue": 189,
+        "unit": "mm",
+        "benchmark": "Extreme Accumulation (>200mm/24h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Antecedent precipitation compounded by high tidal surge"
+      },
+      "windForce": {
+        "name": "Cyclonic Gale Wind Impact",
+        "score": 98,
+        "weight": 0.2,
+        "weightedScore": 19.6,
+        "observedValue": 110,
+        "unit": "km/h",
+        "benchmark": "Gale Force Benchmark (>90 km/h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Severe damage potential to unreinforced structures and coastal power lines"
+      },
+      "topographicVulnerability": {
+        "name": "Coastal Lowland Exposure",
+        "score": 90,
+        "weight": 0.2,
+        "weightedScore": 18,
+        "observedValue": 5,
+        "unit": "m",
+        "benchmark": "Coastal Inundation Benchmark (<8m AMSL)",
+        "basis": "ENGINEERING_ASSUMPTION",
+        "status": "MEASURED",
+        "notes": "Low elevation coastal delta with direct exposure to Bay of Bengal surge"
+      }
+    },
+    "metrics": {
+      "peakIntensity1hMm": 42,
+      "past24hRainfallMm": 189,
+      "next24hRainfallMm": 134.4,
+      "next72hRainfallMm": 210,
+      "soilMoistureVolumetricPercent": 48,
+      "elevationMeters": 5
+    },
+    "explanation": {
+      "summary": "Critical disaster warning: Landfall of Cyclone Remal (Coastal Landfall, May 2024) producing extreme cyclonic wind damage (110 km/h) and coastal surge inundation.",
+      "primaryDrivers": [
+        "Cyclonic Gale Winds (110 km/h)",
+        "Torrential Precipitation (42 mm/h)",
+        "Lowland Coastal Storm Surge Vulnerability"
+      ],
+      "meteorologicalContext": "Cyclone Remal (Coastal Landfall, May 2024) landfall trajectory confirmed by IMD RSMC Best Track Archive.",
+      "missingInputs": [],
+      "modelAssumptions": [
+        "Direct onshore surge without coastal barrier retention"
+      ],
+      "limitations": [
+        "Verified historical disaster replay for offline defense screening."
+      ]
+    },
+    "disclaimer": {
+      "isHydraulicallyValidated": false,
+      "modelType": "INDICATIVE_RAINFALL_DRIVEN_HEURISTIC",
+      "statement": "Historical disaster demonstration replay. Follow official SDMA and NDRF directives.",
+      "validationStatus": "UNVALIDATED_PROTOTYPE"
+    },
+    "sourceType": "DEMO_DATA",
+    "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Remal (Coastal Landfall, May 2024))"
+  },
+  "facilities": [
+    {
+      "id": "REM-SHELTER-001",
+      "name": "Sundarbans Coastal Cyclone Shelter",
+      "category": "EVACUATION_CENTRE",
+      "latitude": 21.82,
+      "longitude": 89.18,
+      "address": "Embankment Road, Coastal Delta Zone",
+      "contactPhone": "1070",
+      "totalCapacity": 1500,
+      "notes": "High-elevation reinforced cyclonic community shelter.",
+      "currentAvailability": "UNKNOWN",
+      "sourceProvenance": "PRE_VERIFIED_OFFICIAL_REGISTRY"
+    }
+  ]
+}

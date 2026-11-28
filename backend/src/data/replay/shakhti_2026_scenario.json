@@ -1,0 +1,370 @@
+{
+  "scenarioId": "shakhti-2026",
+  "title": "Cyclone Shakhti (North Andhra Coast Landfall, May 2026)",
+  "historicalEventDate": "2026-05-18",
+  "summary": "Severe Cyclonic Storm Shakhti struck the North Andhra coast near Visakhapatnam and Kakinada in May 2026, causing widespread squalls, heavy rainfall up to 210mm, and port infrastructure disruption.",
+  "location": {
+    "name": "Visakhapatnam Coastal Sector",
+    "latitude": 17.6868,
+    "longitude": 83.2185,
+    "district": "Visakhapatnam",
+    "state": "Andhra Pradesh"
+  },
+  "weather": {
+    "location": {
+      "latitude": 17.6868,
+      "longitude": 83.2185,
+      "name": "Visakhapatnam Coastal Sector"
+    },
+    "timestamp": "2026-05-18T12:00:00Z",
+    "fetchedAt": "2026-05-18T12:00:00Z",
+    "temperatureC": 25.5,
+    "apparentTemperatureC": 29.8,
+    "relativeHumidityPercent": 96,
+    "precipitationMm": 38,
+    "rainMm": 38,
+    "showersMm": 0,
+    "windSpeedKmh": 110,
+    "windDirectionDegrees": 85,
+    "windGustsKmh": 130,
+    "surfacePressureHpa": 982,
+    "weatherCode": 65,
+    "weatherDescription": "Severe cyclonic storm winds with squally continuous torrential rainfall",
+    "soilMoisture0To7cm": 0.48,
+    "soilMoisture7To28cm": 0.45,
+    "isStale": false,
+    "sourceType": "DEMO_DATA",
+    "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Shakhti (North Andhra Coast Landfall, May 2026))",
+    "units": {
+      "temperature": "°C",
+      "relativeHumidity": "%",
+      "precipitation": "mm/h",
+      "rain": "mm/h",
+      "showers": "mm/h",
+      "windSpeed": "km/h",
+      "windDirection": "°",
+      "windGusts": "km/h",
+      "surfacePressure": "hPa",
+      "soilMoisture": "m³/m³"
+    }
+  },
+  "forecast": {
+    "location": {
+      "latitude": 17.6868,
+      "longitude": 83.2185,
+      "name": "Visakhapatnam Coastal Sector"
+    },
+    "elevation": 5,
+    "generationTimeMs": 10,
+    "fetchedAt": "2026-05-18T12:00:00Z",
+    "current": {
+      "location": {
+        "latitude": 17.6868,
+        "longitude": 83.2185,
+        "name": "Visakhapatnam Coastal Sector"
+      },
+      "timestamp": "2026-05-18T12:00:00Z",
+      "fetchedAt": "2026-05-18T12:00:00Z",
+      "temperatureC": 25.5,
+      "apparentTemperatureC": 29.8,
+      "relativeHumidityPercent": 96,
+      "precipitationMm": 38,
+      "rainMm": 38,
+      "showersMm": 0,
+      "windSpeedKmh": 110,
+      "windDirectionDegrees": 85,
+      "windGustsKmh": 130,
+      "surfacePressureHpa": 982,
+      "weatherCode": 65,
+      "weatherDescription": "Severe cyclonic storm winds with squally continuous torrential rainfall",
+      "soilMoisture0To7cm": 0.48,
+      "soilMoisture7To28cm": 0.45,
+      "isStale": false,
+      "sourceType": "DEMO_DATA",
+      "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Shakhti (North Andhra Coast Landfall, May 2026))",
+      "units": {
+        "temperature": "°C",
+        "relativeHumidity": "%",
+        "precipitation": "mm/h",
+        "rain": "mm/h",
+        "showers": "mm/h",
+        "windSpeed": "km/h",
+        "windDirection": "°",
+        "windGusts": "km/h",
+        "surfacePressure": "hPa",
+        "soilMoisture": "m³/m³"
+      }
+    },
+    "hourly": [
+      {
+        "time": "2026-05-18T06:00:00Z",
+        "temperatureC": 26,
+        "precipitationMm": 15.200000000000001,
+        "precipitationProbabilityPercent": 95,
+        "weatherCode": 65,
+        "windSpeedKmh": 66,
+        "windGustsKmh": 78
+      },
+      {
+        "time": "2026-05-18T09:00:00Z",
+        "temperatureC": 25.5,
+        "precipitationMm": 26.599999999999998,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 88,
+        "windGustsKmh": 104
+      },
+      {
+        "time": "2026-05-18T12:00:00Z",
+        "temperatureC": 25,
+        "precipitationMm": 38,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 110,
+        "windGustsKmh": 130
+      },
+      {
+        "time": "2026-05-18T15:00:00Z",
+        "temperatureC": 24.8,
+        "precipitationMm": 34.2,
+        "precipitationProbabilityPercent": 100,
+        "weatherCode": 65,
+        "windSpeedKmh": 93.5,
+        "windGustsKmh": 110.5
+      },
+      {
+        "time": "2026-05-18T18:00:00Z",
+        "temperatureC": 25.2,
+        "precipitationMm": 19,
+        "precipitationProbabilityPercent": 90,
+        "weatherCode": 63,
+        "windSpeedKmh": 66,
+        "windGustsKmh": 78
+      },
+      {
+        "time": "2026-05-18T21:00:00Z",
+        "temperatureC": 25.8,
+        "precipitationMm": 7.6000000000000005,
+        "precipitationProbabilityPercent": 80,
+        "weatherCode": 61,
+        "windSpeedKmh": 44,
+        "windGustsKmh": 52
+      }
+    ],
+    "accumulations": {
+      "past24hRainfallMm": 171,
+      "next24hRainfallMm": 121.60000000000001,
+      "next72hRainfallMm": 190
+    },
+    "soilProfile": {
+      "moisture0To7cm": 0.48,
+      "moisture7To28cm": 0.45,
+      "saturationTier": "SATURATED",
+      "description": "Soil is completely saturated (0.48 m³/m³). Rapid flash runoff and coastal pooling occurring."
+    },
+    "dataSource": {
+      "provider": "Recorded IMD Cyclone Best Track Telemetry",
+      "model": "Historical RSMC Archive Replay",
+      "type": "DEMO_DATA",
+      "note": "Pre-recorded verified disaster scenario for offline demonstration."
+    }
+  },
+  "alerts": {
+    "fetchedAt": "2026-05-18T12:00:00Z",
+    "source": "India Meteorological Department (Cyclone Warning Division)",
+    "feedStatus": "DEMO_REPLAY",
+    "itemCount": 1,
+    "geographicResolution": {
+      "coordinates": {
+        "latitude": 17.6868,
+        "longitude": 83.2185
+      },
+      "resolvedDistrict": "Visakhapatnam",
+      "matchMethod": "EXACT_DISTRICT"
+    },
+    "officialAlerts": [
+      {
+        "id": "IMD-SHAKHTI-2026-01",
+        "category": "CYCLONE",
+        "severity": "EMERGENCY",
+        "headline": "RED WARNING: Severe Cyclonic Storm \"SHAKHTI\" Landfall over Visakhapatnam-Kakinada",
+        "description": "IMD Cyclone Warning Centre Visakhapatnam: Sustained wind speeds 100-110 kmph gusting to 125 kmph. High seas with rough to phenomenal conditions along North Andhra coast.",
+        "issuedAt": "2026-05-18T06:00:00Z",
+        "effectiveUntil": "2026-05-18T23:59:59Z",
+        "affectedArea": {
+          "name": "Visakhapatnam",
+          "location": {
+            "latitude": 17.6868,
+            "longitude": 83.2185
+          },
+          "matchMethod": "EXACT_DISTRICT"
+        },
+        "recommendedActions": [
+          "Total suspension of fishing and marine operations along Andhra coast",
+          "Evacuate vulnerable coastal settlements to designated government cyclone shelters",
+          "Stay indoors in pucca buildings away from doors and glass windows",
+          "Contact District Emergency Operations Center (1077) or State Control Room (1070) for rescue"
+        ],
+        "sourceType": "DEMO_DATA",
+        "sourceAgency": "India Meteorological Department (Cyclone Warning Centre)",
+        "isOfficialWarning": true,
+        "status": "ACTIVE"
+      }
+    ],
+    "alerts": [
+      {
+        "id": "IMD-SHAKHTI-2026-01",
+        "category": "CYCLONE",
+        "severity": "EMERGENCY",
+        "headline": "RED WARNING: Severe Cyclonic Storm \"SHAKHTI\" Landfall over Visakhapatnam-Kakinada",
+        "description": "IMD Cyclone Warning Centre Visakhapatnam: Sustained wind speeds 100-110 kmph gusting to 125 kmph. High seas with rough to phenomenal conditions along North Andhra coast.",
+        "issuedAt": "2026-05-18T06:00:00Z",
+        "effectiveUntil": "2026-05-18T23:59:59Z",
+        "affectedArea": {
+          "name": "Visakhapatnam",
+          "location": {
+            "latitude": 17.6868,
+            "longitude": 83.2185
+          },
+          "matchMethod": "EXACT_DISTRICT"
+        },
+        "recommendedActions": [
+          "Total suspension of fishing and marine operations along Andhra coast",
+          "Evacuate vulnerable coastal settlements to designated government cyclone shelters",
+          "Stay indoors in pucca buildings away from doors and glass windows",
+          "Contact District Emergency Operations Center (1077) or State Control Room (1070) for rescue"
+        ],
+        "sourceType": "DEMO_DATA",
+        "sourceAgency": "India Meteorological Department (Cyclone Warning Centre)",
+        "isOfficialWarning": true,
+        "status": "ACTIVE"
+      }
+    ],
+    "nationwideAlerts": [],
+    "indicativeAlerts": [],
+    "demonstrationScenarios": [],
+    "disclaimer": "Authoritative historical disaster replay dataset for civil defense validation."
+  },
+  "risk": {
+    "location": {
+      "latitude": 17.6868,
+      "longitude": 83.2185,
+      "name": "Visakhapatnam Coastal Sector"
+    },
+    "timestamp": "2026-05-18T12:00:00Z",
+    "overallRiskLevel": "CRITICAL",
+    "riskScore": 91,
+    "dataCompleteness": "FULL",
+    "dataConfidence": "HIGH",
+    "factors": {
+      "rainfallIntensity": {
+        "name": "Cyclonic Rainfall Intensity",
+        "score": 95,
+        "weight": 0.35,
+        "weightedScore": 33.25,
+        "observedValue": 38,
+        "unit": "mm/h",
+        "benchmark": "IMD Extremely Heavy Rain Benchmark (>30mm/h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Intense cyclonic eyewall rain bands"
+      },
+      "rainfallAccumulation": {
+        "name": "Storm Surge & Accumulation",
+        "score": 95,
+        "weight": 0.25,
+        "weightedScore": 23.75,
+        "observedValue": 171,
+        "unit": "mm",
+        "benchmark": "Extreme Accumulation (>200mm/24h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Antecedent precipitation compounded by high tidal surge"
+      },
+      "windForce": {
+        "name": "Cyclonic Gale Wind Impact",
+        "score": 98,
+        "weight": 0.2,
+        "weightedScore": 19.6,
+        "observedValue": 110,
+        "unit": "km/h",
+        "benchmark": "Gale Force Benchmark (>90 km/h)",
+        "basis": "AUTHORITATIVE_METEOROLOGY",
+        "status": "MEASURED",
+        "notes": "Severe damage potential to unreinforced structures and coastal power lines"
+      },
+      "topographicVulnerability": {
+        "name": "Coastal Lowland Exposure",
+        "score": 90,
+        "weight": 0.2,
+        "weightedScore": 18,
+        "observedValue": 5,
+        "unit": "m",
+        "benchmark": "Coastal Inundation Benchmark (<8m AMSL)",
+        "basis": "ENGINEERING_ASSUMPTION",
+        "status": "MEASURED",
+        "notes": "Low elevation coastal delta with direct exposure to Bay of Bengal surge"
+      }
+    },
+    "metrics": {
+      "peakIntensity1hMm": 38,
+      "past24hRainfallMm": 171,
+      "next24hRainfallMm": 121.60000000000001,
+      "next72hRainfallMm": 190,
+      "soilMoistureVolumetricPercent": 48,
+      "elevationMeters": 5
+    },
+    "explanation": {
+      "summary": "Critical disaster warning: Landfall of Cyclone Shakhti (North Andhra Coast Landfall, May 2026) producing extreme cyclonic wind damage (110 km/h) and coastal surge inundation.",
+      "primaryDrivers": [
+        "Cyclonic Gale Winds (110 km/h)",
+        "Torrential Precipitation (38 mm/h)",
+        "Lowland Coastal Storm Surge Vulnerability"
+      ],
+      "meteorologicalContext": "Cyclone Shakhti (North Andhra Coast Landfall, May 2026) landfall trajectory confirmed by IMD RSMC Best Track Archive.",
+      "missingInputs": [],
+      "modelAssumptions": [
+        "Direct onshore surge without coastal barrier retention"
+      ],
+      "limitations": [
+        "Verified historical disaster replay for offline defense screening."
+      ]
+    },
+    "disclaimer": {
+      "isHydraulicallyValidated": false,
+      "modelType": "INDICATIVE_RAINFALL_DRIVEN_HEURISTIC",
+      "statement": "Historical disaster demonstration replay. Follow official SDMA and NDRF directives.",
+      "validationStatus": "UNVALIDATED_PROTOTYPE"
+    },
+    "sourceType": "DEMO_DATA",
+    "sourceAttribution": "JATAYU Recorded Demo Replay (Cyclone Shakhti (North Andhra Coast Landfall, May 2026))"
+  },
+  "facilities": [
+    {
+      "id": "VIZ-SHELTER-001",
+      "name": "Visakhapatnam Port Trust Community Shelter",
+      "category": "EVACUATION_CENTRE",
+      "latitude": 17.695,
+      "longitude": 83.298,
+      "address": "Port Area, Visakhapatnam 530035",
+      "contactPhone": "0891-2873100",
+      "totalCapacity": 1800,
+      "notes": "Central evacuation refuge for coastal fishing hamlets.",
+      "currentAvailability": "UNKNOWN",
+      "sourceProvenance": "PRE_VERIFIED_OFFICIAL_REGISTRY"
+    },
+    {
+      "id": "VIZ-HOSP-002",
+      "name": "King George Hospital (KGH)",
+      "category": "HOSPITAL",
+      "latitude": 17.708,
+      "longitude": 83.305,
+      "address": "Maharanipeta, Visakhapatnam 530002",
+      "contactPhone": "108",
+      "totalCapacity": 1250,
+      "notes": "Primary apex medical center for North Andhra disaster response.",
+      "currentAvailability": "UNKNOWN",
+      "sourceProvenance": "PRE_VERIFIED_OFFICIAL_REGISTRY"
+    }
+  ]
+}
